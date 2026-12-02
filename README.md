@@ -15,7 +15,7 @@
 
 ---
 
-> ℹ️ **¿La instalaste desde aquí?** Las novedades ya solo llegan por Microsoft Store. Desinstala la versión anterior (Configuración → Aplicaciones) e instálala desde la [Store](https://apps.microsoft.com/detail/9NS9KQMV2ZN3): tu configuración se conserva y se actualiza sola.
+> ℹ️ **¿La instalaste desde aquí?** Las novedades ya solo llegan por Microsoft Store. Instálala desde la [Store](https://apps.microsoft.com/detail/9NS9KQMV2ZN3), ábrela una vez (copia tu configuración) y después desinstala la versión anterior en Configuración → Aplicaciones, sin marcar «borrar mis datos».
 
 ## ✨ Novedades de la 1.4.13
 
